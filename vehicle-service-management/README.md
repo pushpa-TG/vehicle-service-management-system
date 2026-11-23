@@ -11,10 +11,8 @@
 
 | Role | Email Address | Password | Access Level |
 | :--- | :--- | :--- | :--- |
-| **Admin Login** | `admin@autocarservice.com` | `Admin@123` | Full access to all 9 modules, analytics, customers, mechanics, service pricing, and invoice generation |
-| **Customer Login 1** | `rahul.sharma@gmail.com` | `Customer@123` | Customer dashboard, own vehicles, service booking, live status tracker, invoices & payments |
-| **Customer Login 2** | `priya.nair@gmail.com` | `Customer@123` | Customer dashboard, own vehicles, bookings, and history |
-| **Customer Login 3** | `arjun.mehta@yahoo.com` | `Customer@123` | Customer dashboard, own vehicles, bookings, and history |
+| **Admin Login** | `admin@autocarservice.com` | not shred | Full access to all 9 modules, analytics, customers, mechanics, service pricing, and invoice generation |
+| **Customer Login 1** | `rahul.sharma@gmail.com` | null | Customer dashboard, own vehicles, service booking, live status tracker, invoices & payments |
 
 *(All 10 pre-loaded sample customers use password `Customer@123`)*
 
