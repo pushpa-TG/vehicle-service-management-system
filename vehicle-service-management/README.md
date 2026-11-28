@@ -1,6 +1,6 @@
 # Vehicle Service Management System (AutoCare Pro)
 
-**Project Type:** Full-Stack Mini Project (MCA / B.Tech)  
+**Project Type:** Full-Stack  Project (MCA / B.Tech)  
 **Frontend:** HTML5, CSS3, JavaScript (ES6+), React.js (Vite + React Router v6)  
 **Backend:** Node.js, Express.js (REST API, JWT Auth, Bcrypt Password Hashing)  
 **Database:** MySQL (`vehicle_service_db`) with 10 relational tables + automatic seeding
